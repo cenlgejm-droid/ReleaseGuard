@@ -1,3 +1,4 @@
+![ReleaseGuard](cover.png)
 # ReleaseGuard
 
 **Android Release Intelligence**
@@ -51,6 +52,19 @@ Currently available:
 - Browser-based demonstration
 
 Live AAB import and automatic analysis are not implemented yet.
+## Screenshots
+
+### Dashboard
+![Dashboard](dashboard.png)
+
+### Release Comparison
+![Release Comparison](comparison.png)
+
+### Size Intelligence
+![Size Intelligence](size-analysis.png)
+
+### Release Risks
+![Release Risks](risks.png)
 
 ## Roadmap
 
